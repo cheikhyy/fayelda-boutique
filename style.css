@@ -1,0 +1,208 @@
+/* Styles personnalisés */
+      body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background-color: burlywood;
+        color: #333;
+        line-height: 1.6;
+      }
+      
+      .custom-navbar {
+        background-color: #8B4513;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      }
+      
+      .navbar-brand, .nav-link {
+        color: blanchedalmond !important;
+        font-weight: 500;
+      }
+      
+      .nav-link:hover {
+        color: #FFD700 !important;
+      }
+      
+      .hero-image {
+        background: linear-gradient(rgba(139, 69, 19, 0.7), rgba(139, 69, 19, 0.7)), url('hero-imageZ.jpg');
+        background-size: cover;
+        background-position: center;
+        height: 70vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: blanchedalmond;
+        margin-top: 76px;
+      }
+      
+      .concerning {
+        background: linear-gradient(rgba(139, 69, 19, 0.7), rgba(139, 69, 19, 0.7)), url('hero-imageZ.jpg');
+        background-size: cover;
+        background-position: center;
+        height: 50vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: blanchedalmond;
+      }
+      
+      .btn-outline-light:hover {
+        background-color: rgba(255, 255, 255, 0.2);
+      }
+      
+      /* Section produits améliorée */
+      #produit {
+        padding: 40px 20px;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+      
+      .product-card {
+        background-color: blanchedalmond;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        padding: 20px;
+        text-align: center;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        margin-bottom: 25px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        height: 100%;
+      }
+      
+      .product-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+      }
+      
+      .product-img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 8px;
+        margin-bottom: 15px;
+      }
+      
+      .card-text {
+        margin-bottom: 15px;
+        flex-grow: 1;
+      }
+      
+      .product-card button {
+        background-color: #8B4513;
+        color: blanchedalmond;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-weight: bold;
+        transition: background-color 0.3s ease;
+        margin-top: auto;
+        width: 100%;
+      }
+      
+      .product-card button:hover {
+        background-color: #A0522D;
+      }
+      
+      /* Section avis améliorée */
+      .avis-section {
+        padding: 60px 20px;
+        background-color: rgba(255, 235, 205, 0.5);
+      }
+      
+      .avis-card {
+        background-color: blanchedalmond;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        padding: 25px;
+        margin-bottom: 25px;
+        height: 100%;
+      }
+      
+      .client-info {
+        display: flex;
+        align-items: center;
+        margin-bottom: 15px;
+      }
+      
+      .client-avatar {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        background-color: #8B4513;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: blanchedalmond;
+        font-weight: bold;
+        margin-right: 15px;
+      }
+      
+      .client-name {
+        font-weight: bold;
+        color: #8B4513;
+      }
+      
+      .etoiles {
+        color: #FFD700;
+        margin-bottom: 10px;
+      }
+      
+      .commentaire {
+        font-style: italic;
+        color: #555;
+      }
+      
+      /* Section contact */
+      #contact {
+        padding: 60px 20px;
+        background-color: blanchedalmond;
+      }
+      
+      .contact-form {
+        background-color: white;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        padding: 30px;
+      }
+      
+      .form-control:focus {
+        border-color: #8B4513;
+        box-shadow: 0 0 0 0.25rem rgba(139, 69, 19, 0.25);
+      }
+      
+      .submit-btn {
+        background-color: #8B4513;
+        color: blanchedalmond;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-weight: bold;
+        transition: background-color 0.3s ease;
+        width: 100%;
+      }
+      
+      .submit-btn:hover {
+        background-color: #A0522D;
+      }
+      
+      /* Footer */
+      footer {
+        background-color: #8B4513;
+        color: blanchedalmond;
+        text-align: center;
+        padding: 20px;
+      }
+      
+      /* Responsive */
+      @media (max-width: 768px) {
+        .hero-image, .concerning {
+          height: 50vh;
+        }
+        
+        .product-card {
+          width: 100% !important;
+        }
+      }
